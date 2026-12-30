@@ -1,0 +1,47 @@
+<HTML>
+  <HEAD>
+    <TITLE>Personal Profile</TITLE>
+  </HEAD>
+
+  <BODY>
+    <img src="profpic.jpg" alt="Profile Image" height="300px" width="250px">
+    <H1>-ABOUT ME-</H1>
+    <h3>I N F O</h3>
+    <p>Full Name: Angeles, Mara Margarrete C.
+    <br>Age: 17
+    <br>Birthday: 01-31-06
+    <br>Zodiac Sign: Aquarius
+    <br>Course: BSIT</p>
+
+    <h3>H O B B I E S</h3>
+    <ul>
+    <li>Drawing</li>
+    <li>Painting</li>
+    <li>Playing video games</li>
+    <li>Watching movies/series</li>
+    <li>Doing my makeup</li>
+    <li>Listening to music</li>
+    </ul>
+
+   <h3>L I K E S</h3>
+    <ul>
+      <li>CATS</li>
+      <li>Music</li>
+      <li>Movie/series</li>
+      <li>Sleeping</li>
+      <li>Arts/Museum</li>
+      <li>Astronomy</li>
+      <li>Designing</li>
+      </ul>
+
+  <h3>D I S L I K E S</h3>
+    <ul>
+      <li>Hot Weather</li>
+      <li>Loud Noise</li>
+      <li>Crowded places</li>
+      <li>Spicy food</li>
+      <li>Smokes</li>
+      <li>Rude people</li>
+      </ul>
+  </BODY>
+</HTML>
